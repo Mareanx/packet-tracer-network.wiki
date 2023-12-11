@@ -66,12 +66,20 @@ Como dito anteriormente, a topologia utilizada foi a estrela e as principais van
 * A adição de novos dispositivos à rede é simplificada. Basta conectar o novo dispositivo ao switch central, permitindo uma expansão fácil e eficiente da rede conforme as necessidades crescem.
 
 
-
-
-
-
-
 ![Captura de ecrã de 2023-12-11 06-22-44](https://github.com/Mareanx/packet-tracer-network/assets/104228036/c70a1c2e-4c96-440c-98b9-4684ff21633e)
+
+
+## Dispositivos de Classe A - Faixa de IP 26.10.1.1:
+A Classe A possui uma faixa de endereços IP entre 26.10.1.1 e 26.10.1.30. 
+O Gateway padrão em todos os dispositivos é 26.10.1.254
+
+
+
+![Captura de ecrã de 2023-12-11 11-32-38](https://github.com/Mareanx/packet-tracer-network/assets/104228036/eec5aee0-ea20-4e9f-a625-86514570f5f2)
+
+![Captura de ecrã de 2023-12-11 11-35-50](https://github.com/Mareanx/packet-tracer-network/assets/104228036/b4867516-1040-4c56-bd36-030e403a656a)
+
+
 
 
 
