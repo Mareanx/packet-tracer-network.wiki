@@ -35,6 +35,23 @@ A configuração dos equipamentos incluirá:
 * 1 Roteador
 
 Cada rede será configurada com IPs específicos, seguindo a segmentação proposta.
+### **2. Tipo de Cabo:**
+A seleção recaiu sobre cabos Ethernet Cat6 Straight-Through, uma escolha estratégica que combina eficiência na transferência de arquivos com a garantia de alta velocidade de transmissão de dados. Esses cabos, configurados com disposição consistente de fios em ambas as extremidades (Straight-Through), proporcionam um desempenho superior. A categoria Cat6 assegura a largura de banda necessária para atender às demandas de redes modernas, oferecendo conectividade eficiente e de alta performance.
+
+### **3. Sistema Operacional**
+o Windows 10 foi utilizado como sistema operacional padrão para garantir uniformidade e compatibilidade.
+
+### **4. Topologia de Layout Estrela:**
+Foi utilizada uma topologia de layout visual seguindo o modelo de topologia estrela para representar a disposição dos equipamentos e a interconexão entre as redes. Nesse arranjo, cada computador será diretamente conectado a um switch central, formando uma estrutura em estrela.
+
+
+
+
+
+
+
+
+
 
 
 
