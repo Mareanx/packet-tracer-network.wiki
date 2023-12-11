@@ -143,6 +143,9 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 
 
 
+![Untitled ‑ Made with FlexClip (4)](https://github.com/Mareanx/packet-tracer-network/assets/104228036/54dd0d92-3dd6-45d2-8500-9c88ef578be5)
+
+
 
 
 
