@@ -1,10 +1,19 @@
 <br>
-<img src="https://noticiasconcursos.com.br/wp-content/uploads/2018/09/ifma.jpg" height="250">
 
-### Disciplina: Redes I
-### Curso: Bacharelado em Ciência da Computação 
-### Aluna: Mariana Ribeiro
-### Professor: 
+<table border="1">
+    <tr>
+        <td><img src="https://noticiasconcursos.com.br/wp-content/uploads/2018/09/ifma.jpg" height="250"" alt="Ifma"></td>
+        <td>
+            <p>Disciplina: Redes I</p>
+            <p>Curso: Bacharelado em Ciência da Computação </p>
+            <p>Professor: <a href=""https://github.com/agenteph>Paulo Henrique Barbosa</p>
+            <p> Aluna: Mariana Ribeiro</p>
+        </td>
+    </tr>
+</table>
+
+
+
 <br>
 
 ## Introdução 
