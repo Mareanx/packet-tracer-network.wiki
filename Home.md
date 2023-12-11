@@ -280,7 +280,9 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 # Conclusão: 
 Em síntese, a conclusão geral destaca a eficácia das soluções implementadas em ambas as fases do projeto. A abordagem técnica adotada, aliada à escolha de equipamentos e configurações adequadas, resultou em redes que atendem às exigências de conectividade, segurança e escalabilidade. A confiança depositada pelo proprietário na continuidade do projeto ressalta o sucesso da implementação da infraestrutura de rede na Empresa EHNOS
 
+<br>
 
+Anexo do arquivo: https://github.com/Mareanx/packet-tracer-network/blob/main/redes3(5).pkt
 
 
 
