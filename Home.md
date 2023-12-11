@@ -44,6 +44,21 @@ o Windows 10 foi utilizado como sistema operacional padrão para garantir unifor
 ### **4. Topologia de Layout Estrela:**
 Foi utilizada uma topologia de layout visual seguindo o modelo de topologia estrela para representar a disposição dos equipamentos e a interconexão entre as redes. Nesse arranjo, cada computador será diretamente conectado a um switch central, formando uma estrutura em estrela.
 
+## **Equipamentos Utilizados**
+* 10 Computadores Classe A
+* 10 Computadores Classe B
+* 5 Computadores Classe C
+* 3 Switchs 2609-24TTT: conhecido por fornecer um desempenho confiável, essencial para redes corporativas e ambientes de campus
+* 2 hub's
+* 1 Router 2911: projetado para oferecer um desempenho robusto, adequado para redes de médio a grande porte (em caso de expansão, pode oferecer um ótimo desempenho) 
+
+
+
+![Captura de ecrã de 2023-12-11 06-05-45](https://github.com/Mareanx/packet-tracer-network/assets/104228036/86e30b8b-987e-44b9-ab95-ea4cc3b42874)
+
+
+
+
 
 
 
