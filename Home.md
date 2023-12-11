@@ -143,8 +143,10 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 
 ### Teste no modo simulação: 
 
+https://github.com/Mareanx/packet-tracer-network/assets/104228036/833ffc96-c8be-432e-9fca-420e18c74025
 
-https://github.com/Mareanx/packet-tracer-network/assets/104228036/99954575-536d-4ff1-a409-a52f8a7d791e
+
+
 
 
 ## Contexto do Projeto - Parte 2:Expansão para Filial
