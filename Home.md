@@ -200,16 +200,24 @@ Os dispositivos dessa Classe possuem ips entre 10.10.1.1 e 10.10.1.28.
 A escolha dos ips foi feita de forma automática (DHCP) através do servidor 
 
 ![Captura de ecrã de 2023-12-11 19-06-45](https://github.com/Mareanx/packet-tracer-network/assets/104228036/4125c7c3-f507-45da-ad9d-9a76ba82e556)
+![Captura de ecrã de 2023-12-11 19-16-35](https://github.com/Mareanx/packet-tracer-network/assets/104228036/8ac2f92c-8649-4900-a157-f40b5e7709f6)
+
+
 
 ### Dispositivos de Classe B (sala 1) - IPS 162.167.1.0
 Os dispositivos dessa Classe possuem ips entre 162.167.1.10 e 162.167.1.15. O Gateway padrão é de 162.167.1.254
 ![Captura de ecrã de 2023-12-11 19-12-47](https://github.com/Mareanx/packet-tracer-network/assets/104228036/443a7bf3-28d7-40d8-8b89-1465b28ee492)
+![Captura de ecrã de 2023-12-11 19-17-23](https://github.com/Mareanx/packet-tracer-network/assets/104228036/1cf8b5f2-e4ca-406f-b1a7-84fe3f2834d0)
+
+
 
 ### Dispositivos de Classe B (sala 2) - IPS 161.168.1.0
 Os dispositivos dessa Classe possuem ips entre 161.168.1.1 e 162.167.1.2. O Gateway padrão é de 161.168.1.254
 
 
 ![Captura de ecrã de 2023-12-11 19-15-00](https://github.com/Mareanx/packet-tracer-network/assets/104228036/7e4bf42c-116a-410a-8e52-3ed8ebc37f9d)
+
+![Captura de ecrã de 2023-12-11 19-18-25](https://github.com/Mareanx/packet-tracer-network/assets/104228036/33663d41-4752-4b9e-a279-459bec2cc39b)
 
 
 
