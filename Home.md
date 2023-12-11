@@ -143,7 +143,12 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 
 ### Teste no modo simulação: 
 
-https://github.com/Mareanx/packet-tracer-network/assets/104228036/833ffc96-c8be-432e-9fca-420e18c74025
+
+
+
+https://github.com/Mareanx/packet-tracer-network/assets/104228036/75e9057d-4066-4fe9-98c3-d4bf47536ed5
+
+
 
 
 
@@ -236,6 +241,10 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 
 ### Teste dos Dispositivos de Classe A: 
 ![Captura de ecrã de 2023-12-11 19-25-53](https://github.com/Mareanx/packet-tracer-network/assets/104228036/de803ece-ba6c-4b96-91f3-b27f5cd42f45)
+* Configuração do Server:
+
+![Captura de ecrã de 2023-12-11 20-27-16](https://github.com/Mareanx/packet-tracer-network/assets/104228036/3b2a3d77-fd40-4e83-851d-a2d11e2999a0)
+
 
 ### Teste dos Dispositivos de Classe B(Sala 1): 
 
@@ -243,6 +252,24 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 
 ### Teste dos Dispositivos de Classe B(Sala 2): 
 ![Captura de ecrã de 2023-12-11 19-38-55](https://github.com/Mareanx/packet-tracer-network/assets/104228036/1a30bf36-0380-4070-9bb0-817703a8e074)
+
+
+## Teste no modo simulação: 
+
+
+[SimulacaoPredio2.webm](https://github.com/Mareanx/packet-tracer-network/assets/104228036/762ad794-9915-4762-85ba-fc026f932cf3)
+
+## Teste de Conectividade entre os dois prédios:
+* Por ping:
+
+![Captura de ecrã de 2023-12-11 20-18-55](https://github.com/Mareanx/packet-tracer-network/assets/104228036/633a98e6-fa5b-4e50-b9c7-c5a30adca726)
+
+* Pelo modo simulação: 
+
+[conectividade predio 1 e predio 2.webm](https://github.com/Mareanx/packet-tracer-network/assets/104228036/5ea8e7fb-93fd-4a0e-b14f-7ad685f4ed95)
+
+# Conclusão: 
+Em síntese, a conclusão geral destaca a eficácia das soluções implementadas em ambas as fases do projeto. A abordagem técnica adotada, aliada à escolha de equipamentos e configurações adequadas, resultou em redes que atendem às exigências de conectividade, segurança e escalabilidade. A confiança depositada pelo proprietário na continuidade do projeto ressalta o sucesso da implementação da infraestrutura de rede na Empresa EHNOS
 
 
 
