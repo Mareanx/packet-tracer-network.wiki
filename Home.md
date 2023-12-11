@@ -96,6 +96,14 @@ A Classe C possui uma faixa de dispositivos de endereços IP entre 195.162.1.4 e
 
 ![Captura de ecrã de 2023-12-11 11-49-33](https://github.com/Mareanx/packet-tracer-network/assets/104228036/035fb823-88c0-4551-8493-3a17c3f769de)
 
+## Conexão das 3 redes
+A conexão das redes é feita através do roteador. Para que a conexão seja bem sucedida é necessário configurar as placas GigabitEthernet de acordo com os Gateways utilizados nos dispositivos, assim temos a seguinte configuração: 
+
+
+![Captura de ecrã de 2023-12-11 11-51-24](https://github.com/Mareanx/packet-tracer-network/assets/104228036/36bfc37b-894f-4c84-8f58-85751d3e5470)
+![Captura de ecrã de 2023-12-11 11-51-39](https://github.com/Mareanx/packet-tracer-network/assets/104228036/b6fc5efe-0d3b-461f-bc9e-485f1febf7ea)
+![Captura de ecrã de 2023-12-11 11-51-43](https://github.com/Mareanx/packet-tracer-network/assets/104228036/331ca99a-0a70-4b0f-b2cd-7d3b04972fb8)
+
 
 
 
