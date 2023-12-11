@@ -282,8 +282,7 @@ Em síntese, a conclusão geral destaca a eficácia das soluções implementadas
 
 <br>
 
-Anexo do arquivo: https://github.com/Mareanx/packet-tracer-network/blob/main/redes3(5).pkt
-
+Anexo do arquivo: https://github.com/Mareanx/packet-tracer-network/blob/main/redecompleta.pkt
 
 
 
