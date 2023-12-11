@@ -117,11 +117,29 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 ![Captura de ecrã de 2023-12-10 06-46-14](https://github.com/Mareanx/packet-tracer-network/assets/104228036/59b7838e-8eef-4ed4-8fba-df875265aede)
 ![Captura de ecrã de 2023-12-10 06-46-20](https://github.com/Mareanx/packet-tracer-network/assets/104228036/47a713ec-ff5a-4e81-81be-ddfd9c1a4de2)
 
+### Teste dos Dispositivos de Classe B: 
+
+
+
+![Captura de ecrã de 2023-12-10 19-52-12](https://github.com/Mareanx/packet-tracer-network/assets/104228036/44df3911-678d-4989-9e46-a1f33a6dd687)
+
+![Captura de ecrã de 2023-12-10 19-52-26](https://github.com/Mareanx/packet-tracer-network/assets/104228036/ac143dd7-fb34-4804-9f4d-386b4799293f)
+
+![Captura de ecrã de 2023-12-10 19-53-14](https://github.com/Mareanx/packet-tracer-network/assets/104228036/7d8d3c05-1c22-4c43-a61d-c853a444ee45)
+
+![Captura de ecrã de 2023-12-10 19-52-41](https://github.com/Mareanx/packet-tracer-network/assets/104228036/71d85f05-e124-4214-9a05-b5413c74b7c4)
+
+![Captura de ecrã de 2023-12-10 19-53-00](https://github.com/Mareanx/packet-tracer-network/assets/104228036/296c747d-3f18-4d69-9d2a-3c332a7bd918)
+
+### Teste dos Dispositivos de Classe C: 
 
 
 
 
-
+![Captura de ecrã de 2023-12-10 19-53-14](https://github.com/Mareanx/packet-tracer-network/assets/104228036/6c5fac70-f2e6-463b-85ab-e7a9c66fa9fb)
+![Captura de ecrã de 2023-12-10 19-53-21](https://github.com/Mareanx/packet-tracer-network/assets/104228036/6f3b9365-e0d2-49d0-bf59-22c439629577)
+![Captura de ecrã de 2023-12-10 19-53-27](https://github.com/Mareanx/packet-tracer-network/assets/104228036/2bf15bc8-be25-4e4f-9398-2e9064dca07e)
+![Captura de ecrã de 2023-12-10 19-53-35](https://github.com/Mareanx/packet-tracer-network/assets/104228036/166a662e-1058-4e5c-bb0d-68e7596bb5b4)
 
 
 
