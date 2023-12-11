@@ -141,9 +141,81 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 ![Captura de ecrã de 2023-12-10 19-53-27](https://github.com/Mareanx/packet-tracer-network/assets/104228036/2bf15bc8-be25-4e4f-9398-2e9064dca07e)
 ![Captura de ecrã de 2023-12-10 19-53-35](https://github.com/Mareanx/packet-tracer-network/assets/104228036/166a662e-1058-4e5c-bb0d-68e7596bb5b4)
 
+### Teste no modo simulação: 
 
 
-![Untitled ‑ Made with FlexClip (4)](https://github.com/Mareanx/packet-tracer-network/assets/104228036/54dd0d92-3dd6-45d2-8500-9c88ef578be5)
+https://github.com/Mareanx/packet-tracer-network/assets/104228036/99954575-536d-4ff1-a409-a52f8a7d791e
+
+
+## Contexto do Projeto - Parte 2:Expansão para Filial
+Após o sucesso na implementação da rede principal da Empresa EHNOS, surge a necessidade de expandir a infraestrutura para uma nova filial. O proprietário confia na expertise em redes e solicita a criação de uma rede completa no segundo prédio, com comunicação eficiente entre ambas as filiais.
+
+## Solicitações do Proprietário para a Nova Filial:
+### **1. Adição de 25 Computadores:**
+Integração de 25 novos dispositivos na nova filial, compreendendo 15 computadores fixos e 5 notebooks com conectividade Wi-Fi.
+
+### **2. Roteadores Wi-Fi:**
+Inclusão de 2 roteadores Wi-Fi para proporcionar conectividade sem fio em ambientes específicos.
+
+### **3. Endereços Automáticos:**
+Configuração de um serviço de endereços automáticos para a nova rede, simplificando a gestão de IPs.
+
+### **4.Conectividade entre Prédio Principal e Filial:**
+Estabelecimento de uma comunicação total entre as duas filiais, permitindo o compartilhamento de arquivos e recursos de forma eficiente.
+
+### **5. Dois Ambientes para Reuniões:**
+Implementação de dois ambientes específicos para reuniões, garantindo conectividade estável e confiável.
+
+## Abordagem do Projeto - Parte 2:
+### 1. Equipamentos: 
+* 20 Computadores de Classe A
+* 5 Computadores de Classe B (Laptops)
+* 1 Roteador 
+* 2 Acess Point (wireless)
+* 1 Servidor (DHCP - IPS AUTOMÁTICOS)
+* 1 Multislayer Switch 3560
+* 4 Switch's 2960
+
+Cada rede será configurada com IPs específicos, seguindo a segmentação proposta.
+
+![Captura de ecrã de 2023-12-11 18-59-25](https://github.com/Mareanx/packet-tracer-network/assets/104228036/24625912-eed5-44a2-bd77-4bcbdaf786a1)
+
+
+### 2. Tipo de Cabo:
+A seleção recaiu sobre cabos Ethernet Cat6 Straight-Through, em alguns casos foi feita a utilização de cabos Cross-Over.
+
+### **3. Sistema Operacional**
+o Windows 10 foi utilizado como sistema operacional padrão para garantir uniformidade e compatibilidade.
+
+### **4. Topologia de Layout Estrela:**
+Assim como no primeiro prédio, a topologia estrela foi mantida
+
+## Organização da Rede: 
+
+
+![Captura de ecrã de 2023-12-11 19-03-42](https://github.com/Mareanx/packet-tracer-network/assets/104228036/1f4e777c-03a2-4fd7-a812-807532e3494e)
+
+### Dispositivos de Classe A - IPS 10.10.1.0
+Os dispositivos dessa Classe possuem ips entre 10.10.1.1 e 10.10.1.28.
+A escolha dos ips foi feita de forma automática (DHCP) através do servidor 
+
+![Captura de ecrã de 2023-12-11 19-06-45](https://github.com/Mareanx/packet-tracer-network/assets/104228036/4125c7c3-f507-45da-ad9d-9a76ba82e556)
+
+### Dispositivos de Classe B (sala 1) - IPS 162.167.1.0
+Os dispositivos dessa Classe possuem ips entre 162.167.1.10 e 162.167.1.15. O Gateway padrão é de 162.167.1.254
+![Captura de ecrã de 2023-12-11 19-12-47](https://github.com/Mareanx/packet-tracer-network/assets/104228036/443a7bf3-28d7-40d8-8b89-1465b28ee492)
+
+### Dispositivos de Classe B (sala 2) - IPS 161.168.1.0
+Os dispositivos dessa Classe possuem ips entre 161.168.1.1 e 162.167.1.2. O Gateway padrão é de 161.168.1.254
+
+
+![Captura de ecrã de 2023-12-11 19-15-00](https://github.com/Mareanx/packet-tracer-network/assets/104228036/7e4bf42c-116a-410a-8e52-3ed8ebc37f9d)
+
+
+
+
+
+
 
 
 
