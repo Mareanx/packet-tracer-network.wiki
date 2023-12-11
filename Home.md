@@ -10,6 +10,36 @@
 ## Introdução 
 Esta wiki foi elaborada para apresentar e informatizar o projeto desenvolvido na disciplina de Redes I, utilizando o simulador Cisco Packet Tracer. O objetivo principal do projeto é oferecer uma visão abrangente dos passos essenciais para construir uma rede de computadores eficiente. A abordagem engloba desde a configuração de endereços IP até a conexão com outras redes.
 
+<br>
+
+## Contexto do Projeto - Parte 1:
+Neste projeto, o objetivo é criar uma infraestrutura de rede para a Empresa EHNOS, conectando 25 computadores e proporcionando acesso à internet. Como responsável por tecnologia, a tarefa envolve a organização e montagem completa da rede, atendendo às expectativas do proprietário.
+
+## **Solicitações do Proprietário:**
+### **1.Conectividade para 25 Computadores:**
+O proprietário expressou a necessidade de conectar todos os 25 computadores da empresa em uma única rede. Isso envolve a criação de segmentações distintas para melhor gerenciamento e organização.
+### **2.Segmentação da Rede por Classes de Endereços:**
+Foi solicitada a segmentação da rede em três classes de endereços diferentes, distribuídas de acordo com o número de computadores em cada segmento.
+### **3.Interligação entre Redes:**
+O proprietário expressou o interesse em garantir a comunicação eficiente entre as diferentes redes, enfatizando a interligação adequada para facilitar a colaboração e o compartilhamento de recursos.
+### **4.Desenho (Layout) da Estrutura:**
+Além da funcionalidade, o proprietário solicitou um desenho visual (layout) que represente claramente a disposição dos equipamentos na infraestrutura de rede, proporcionando uma visão abrangente.
+<br> 
+
+## **Abordagem do Projeto:**
+### **1. Equipamentos:**
+
+A configuração dos equipamentos incluirá:
+* 2 Hubs
+* 3 Switches
+* 1 Roteador
+
+Cada rede será configurada com IPs específicos, seguindo a segmentação proposta.
+
+
+
+
+
 
 
 
