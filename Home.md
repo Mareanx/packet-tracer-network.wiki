@@ -69,7 +69,7 @@ Como dito anteriormente, a topologia utilizada foi a estrela e as principais van
 ![Captura de ecrã de 2023-12-11 06-22-44](https://github.com/Mareanx/packet-tracer-network/assets/104228036/c70a1c2e-4c96-440c-98b9-4684ff21633e)
 
 
-## Dispositivos de Classe A - Faixa de IP 26.10.1.1:
+## Dispositivos de Classe A - Faixa de IP 26.10.1.0:
 A Classe A possui uma faixa de endereços IP entre 26.10.1.1 e 26.10.1.30. 
 O Gateway padrão em todos os dispositivos é 26.10.1.254
 
@@ -78,6 +78,25 @@ O Gateway padrão em todos os dispositivos é 26.10.1.254
 ![Captura de ecrã de 2023-12-11 11-32-38](https://github.com/Mareanx/packet-tracer-network/assets/104228036/eec5aee0-ea20-4e9f-a625-86514570f5f2)
 
 ![Captura de ecrã de 2023-12-11 11-35-50](https://github.com/Mareanx/packet-tracer-network/assets/104228036/b4867516-1040-4c56-bd36-030e403a656a)
+
+## Dispositivos de Classe B - Faixa de IP 170.162.1.0: 
+A Classe B possui uma faixa de endereços IP entre 170.162.1.1 e 170.162.1.15.
+O Gateway padrão em todos os dispositivos é 170.162.1.254
+
+
+
+![Captura de ecrã de 2023-12-11 11-43-46](https://github.com/Mareanx/packet-tracer-network/assets/104228036/4e990c98-0f43-417b-83aa-ea95095e3fe1)
+
+![Captura de ecrã de 2023-12-11 11-43-20](https://github.com/Mareanx/packet-tracer-network/assets/104228036/b3d68fce-8ed8-4771-9dbb-43a53b90888b)
+
+## Dispositivos de Classe C - Faixa de IP 195.162.1.0
+A Classe C possui uma faixa de dispositivos de endereços IP entre 195.162.1.4 e 195.162.1.16. O Gateway padrão em todos os dispositivos é 195.162.1.254
+
+![Captura de ecrã de 2023-12-11 11-48-21](https://github.com/Mareanx/packet-tracer-network/assets/104228036/3d6b29c6-c254-4a65-bb85-5c873f51a8fd)
+
+![Captura de ecrã de 2023-12-11 11-49-33](https://github.com/Mareanx/packet-tracer-network/assets/104228036/035fb823-88c0-4551-8493-3a17c3f769de)
+
+
 
 
 
