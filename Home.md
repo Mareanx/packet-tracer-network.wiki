@@ -200,6 +200,7 @@ Os dispositivos dessa Classe possuem ips entre 10.10.1.1 e 10.10.1.28.
 A escolha dos ips foi feita de forma automática (DHCP) através do servidor 
 
 ![Captura de ecrã de 2023-12-11 19-06-45](https://github.com/Mareanx/packet-tracer-network/assets/104228036/4125c7c3-f507-45da-ad9d-9a76ba82e556)
+
 ![Captura de ecrã de 2023-12-11 19-16-35](https://github.com/Mareanx/packet-tracer-network/assets/104228036/8ac2f92c-8649-4900-a157-f40b5e7709f6)
 
 
@@ -207,6 +208,8 @@ A escolha dos ips foi feita de forma automática (DHCP) através do servidor
 ### Dispositivos de Classe B (sala 1) - IPS 162.167.1.0
 Os dispositivos dessa Classe possuem ips entre 162.167.1.10 e 162.167.1.15. O Gateway padrão é de 162.167.1.254
 ![Captura de ecrã de 2023-12-11 19-12-47](https://github.com/Mareanx/packet-tracer-network/assets/104228036/443a7bf3-28d7-40d8-8b89-1465b28ee492)
+
+
 ![Captura de ecrã de 2023-12-11 19-17-23](https://github.com/Mareanx/packet-tracer-network/assets/104228036/1cf8b5f2-e4ca-406f-b1a7-84fe3f2834d0)
 
 
@@ -219,18 +222,25 @@ Os dispositivos dessa Classe possuem ips entre 161.168.1.1 e 162.167.1.2. O Gate
 
 ![Captura de ecrã de 2023-12-11 19-18-25](https://github.com/Mareanx/packet-tracer-network/assets/104228036/33663d41-4752-4b9e-a279-459bec2cc39b)
 
+## Conexão das 3 redes
+A conexão das redes é feita através do roteador. Para que a conexão seja bem sucedida é necessário configurar as placas GigabitEthernet de acordo com os Gateways utilizados nos dispositivos, assim temos a seguinte configuração: 
 
+![Captura de ecrã de 2023-12-11 19-27-53](https://github.com/Mareanx/packet-tracer-network/assets/104228036/923ef3ae-1e72-4fd3-a823-581dde616ec8)
+![Captura de ecrã de 2023-12-11 19-27-59](https://github.com/Mareanx/packet-tracer-network/assets/104228036/c29c699f-d01d-433b-9b4c-26c9fea810c2)
+![Captura de ecrã de 2023-12-11 19-28-07](https://github.com/Mareanx/packet-tracer-network/assets/104228036/28b8d3a1-b0f1-4ec0-abf5-d4ffe4f2125a)
 
+## Teste de Ping
+Para testar se a conexão entre as redes foi bem sucedida foi feito teste de ping. Utilizando o PC 1 de Classe A foi realizado o teste de ping entre todos os dispositivos do prédio 2.
 
+### Teste dos Dispositivos de Classe A: 
+![Captura de ecrã de 2023-12-11 19-25-53](https://github.com/Mareanx/packet-tracer-network/assets/104228036/de803ece-ba6c-4b96-91f3-b27f5cd42f45)
 
+### Teste dos Dispositivos de Classe B(Sala 1): 
 
+![Captura de ecrã de 2023-12-11 19-36-23](https://github.com/Mareanx/packet-tracer-network/assets/104228036/8853fccf-3fb2-4976-9095-6c02f917327f)
 
-
-
-
-
-
-
+### Teste dos Dispositivos de Classe B(Sala 2): 
+![Captura de ecrã de 2023-12-11 19-38-55](https://github.com/Mareanx/packet-tracer-network/assets/104228036/1a30bf36-0380-4070-9bb0-817703a8e074)
 
 
 
