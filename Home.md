@@ -104,6 +104,18 @@ A conexão das redes é feita através do roteador. Para que a conexão seja bem
 ![Captura de ecrã de 2023-12-11 11-51-39](https://github.com/Mareanx/packet-tracer-network/assets/104228036/b6fc5efe-0d3b-461f-bc9e-485f1febf7ea)
 ![Captura de ecrã de 2023-12-11 11-51-43](https://github.com/Mareanx/packet-tracer-network/assets/104228036/331ca99a-0a70-4b0f-b2cd-7d3b04972fb8)
 
+## Teste de Ping
+Para testar se a conexão entre as redes foi bem sucedida foi feito teste de ping. Utilizando o PC 1 de Classe A foi realizado o teste de ping entre todos os dispositivos do prédio 1.
+
+### Teste dos Dispositivos de Classe A: 
+![Captura de ecrã de 2023-12-04 00-04-15](https://github.com/Mareanx/packet-tracer-network/assets/104228036/fa541898-7b2e-4d29-ac8e-5628b63c4246)
+![Captura de ecrã de 2023-12-10 06-44-56](https://github.com/Mareanx/packet-tracer-network/assets/104228036/f8e61048-8746-4fc9-852b-c3dd5e944323)
+![Captura de ecrã de 2023-12-10 06-45-12](https://github.com/Mareanx/packet-tracer-network/assets/104228036/b5d12ba4-bc6f-46ff-9c8c-902275ab9227)
+
+![Captura de ecrã de 2023-12-10 06-45-48](https://github.com/Mareanx/packet-tracer-network/assets/104228036/a887bf85-47f0-470c-96ba-8549328095dc)
+
+![Captura de ecrã de 2023-12-10 06-46-14](https://github.com/Mareanx/packet-tracer-network/assets/104228036/59b7838e-8eef-4ed4-8fba-df875265aede)
+![Captura de ecrã de 2023-12-10 06-46-20](https://github.com/Mareanx/packet-tracer-network/assets/104228036/47a713ec-ff5a-4e81-81be-ddfd9c1a4de2)
 
 
 
