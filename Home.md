@@ -56,6 +56,11 @@ Foi utilizada uma topologia de layout visual seguindo o modelo de topologia estr
 
 ![Captura de ecrã de 2023-12-11 06-05-45](https://github.com/Mareanx/packet-tracer-network/assets/104228036/86e30b8b-987e-44b9-ab95-ea4cc3b42874)
 
+## **Organização da Rede**
+Como dito anteriormente, a topologia utilizada foi a estrela:
+
+![Captura de ecrã de 2023-12-11 06-22-44](https://github.com/Mareanx/packet-tracer-network/assets/104228036/c70a1c2e-4c96-440c-98b9-4684ff21633e)
+
 
 
 
