@@ -212,12 +212,15 @@ Assim como no primeiro prédio, a topologia estrela foi mantida
 ![Captura de ecrã de 2023-12-11 19-03-42](https://github.com/Mareanx/packet-tracer-network/assets/104228036/1f4e777c-03a2-4fd7-a812-807532e3494e)
 
 ### Dispositivos de Classe A - IPS 10.10.1.0
-Os dispositivos dessa Classe possuem ips entre 10.10.1.1 e 10.10.1.28.
+Os dispositivos dessa Classe possuem ips entre 10.10.1.2 e 10.10.1.28.
 A escolha dos ips foi feita de forma automática (DHCP) através do servidor 
 
 ![Captura de ecrã de 2023-12-11 19-06-45](https://github.com/Mareanx/packet-tracer-network/assets/104228036/4125c7c3-f507-45da-ad9d-9a76ba82e556)
 
 ![Captura de ecrã de 2023-12-11 19-16-35](https://github.com/Mareanx/packet-tracer-network/assets/104228036/8ac2f92c-8649-4900-a157-f40b5e7709f6)
+
+
+![Captura de ecrã de 2023-12-12 14-20-35](https://github.com/Mareanx/packet-tracer-network/assets/104228036/e90d1a97-fc21-4456-ab8d-9b1542faa779)
 
 
 
