@@ -250,9 +250,6 @@ Para testar se a conexão entre as redes foi bem sucedida foi feito teste de pin
 
 ### Teste dos Dispositivos de Classe A: 
 ![Captura de ecrã de 2023-12-11 19-25-53](https://github.com/Mareanx/packet-tracer-network/assets/104228036/de803ece-ba6c-4b96-91f3-b27f5cd42f45)
-* Configuração do Server:
-
-![Captura de ecrã de 2023-12-11 20-27-16](https://github.com/Mareanx/packet-tracer-network/assets/104228036/3b2a3d77-fd40-4e83-851d-a2d11e2999a0)
 
 
 ### Teste dos Dispositivos de Classe B(Sala 1): 
